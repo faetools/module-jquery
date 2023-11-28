@@ -1,5 +1,5 @@
 module github.com/faetools/module-jquery
 
-go 1.21.3
+go 1.21.4
 
-require github.com/faetools/module-js-bundler v0.0.0-20231109191457-fbb790cfec4c // indirect
+require github.com/faetools/module-js-bundler v0.0.0-20231128153553-d87d1c60f364 // indirect
