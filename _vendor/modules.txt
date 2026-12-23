@@ -1,1 +1,1 @@
-# github.com/faetools/module-js-bundler v0.0.0-20261222170704-649400fd4b05
+# github.com/faetools/module-js-bundler v0.0.0-20261223004854-ce98d13360ba
