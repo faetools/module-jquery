@@ -3,6 +3,28 @@
 
 ![Template Coverage](https://img.shields.io/badge/template_coverage-100%25-brightgreen) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
+<h3 align="center">jQuery for Hugo sites and modules</h3>
+
+A Hugo module that adds [jQuery](https://jquery.com) 3.7.0 to a site's own script bundle. Several modules can need it, and each page still loads it once, from the site itself rather than from someone else's server.
+
+## Usage
+
+Import the module in the configuration of the site or module:
+
+```yaml
+module:
+  imports:
+    - path: github.com/faetools/module-jquery
+```
+
+jQuery goes into the bundle of [module-js-bundler](https://github.com/faetools/module-js-bundler), so each page needs `{{ partial "footer/js" . }}` at its end.
+
+The bundle holds the scripts in the order of their paths, and jQuery is `js/jquery-3.7.0.js`. A script that uses it must come later in the alphabet, such as `assets/js/toggle.js` or `assets/js/jquery-menu.js`.
+
+## Additional Information
+
+- [**Roadmap**](docs/roadmap.md): what is planned and not yet done.
+
 ## Contributing
 
 Contributions are welcome — please open an issue or a pull request on [GitHub](https://github.com/faetools/module-jquery).
